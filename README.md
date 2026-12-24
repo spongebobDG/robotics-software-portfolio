@@ -6,12 +6,12 @@
 
 | [TurtleBot Fleet Ops](https://github.com/spongebobDG/turtlebot-fleet-ops) | [Dobot Vision Sorter](https://github.com/spongebobDG/dobot-vision-sorter) |
 |---|---|
-| <img src="https://raw.githubusercontent.com/spongebobDG/turtlebot-fleet-ops/main/screenshot/demo-goal.gif" alt="목적지로 이동하는 TurtleBot3와 웹 관제 지도" width="400"> | <img src="https://raw.githubusercontent.com/spongebobDG/dobot-vision-sorter/main/assets/demo.gif" alt="블록을 집어 분류함에 옮기는 Dobot" width="400"> |
+| <img src="https://raw.githubusercontent.com/spongebobDG/turtlebot-fleet-ops/main/screenshot/demo-goal.gif" alt="목적지로 이동하는 TurtleBot3와 웹 관제 지도" width="250"> | <img src="https://raw.githubusercontent.com/spongebobDG/dobot-vision-sorter/main/assets/demo.gif" alt="블록을 집어 분류함에 옮기는 Dobot" width="250"> |
 | 웹에서 지정한 목적지로 이동하는 TurtleBot3 | 카메라로 블록을 구분해 옮기는 로봇 팔 |
 
 | [Camping Safe Guard](https://github.com/spongebobDG/Camping-Safe-Guard) | [ROS 2 Custom AGV](https://github.com/spongebobDG/ros2-custom-agv) |
 |---|---|
-| <img src="https://raw.githubusercontent.com/spongebobDG/Camping-Safe-Guard/main/docs/images/demo.gif" alt="가스 농도에 따라 경보가 바뀌는 시연" width="400"> | <img src="https://raw.githubusercontent.com/spongebobDG/ros2-custom-agv/main/docs/media/agv-demo.gif" alt="직접 제작한 AGV의 실내 주행" width="400"> |
+| <img src="https://raw.githubusercontent.com/spongebobDG/Camping-Safe-Guard/main/docs/images/demo.gif" alt="가스 농도에 따라 경보가 바뀌는 시연" width="250"> | <img src="https://raw.githubusercontent.com/spongebobDG/ros2-custom-agv/main/docs/media/agv-demo.gif" alt="직접 제작한 AGV의 실내 주행" width="250"> |
 | 일산화탄소를 감지해 웨어러블로 알리는 장치 | 직접 제작한 2륜 AGV의 실기 주행 |
 
 ## 프로젝트
