@@ -23,7 +23,8 @@
 | [Dobot Vision Sorter](projects/dobot-vision-sorter.md) | 개인 | 직접 만든 데이터셋으로 학습, 실기기 선별 **64.7초** |
 | [ROS 2 Custom AGV](projects/ros2-custom-agv.md) | 차량 직접 제작 | EKF 센서 융합, SLAM, Nav2 연결, 실기 주행 영상 |
 | [Robot Arm Vision](projects/aip-robotarm-vision.md) | 개인 | 4축 조그 **5분 18초** 동안 1초 이상 통신 끊김 0건 |
-| [AIP Swarm](projects/aip-swarm.md) | 5인 팀 | 웹 관제·카메라·서브 차량 담당, 3대 동시 구동은 대역폭 문제로 실패 |
+| [AIP Swarm](projects/aip-swarm.md) | 5인 팀 | 웹 관제·카메라·서브 차량 담당, 3대 동시 구동은 무선 통신 지연으로 실패 |
+| [sLLM Mission Gate](https://github.com/spongebobDG/sllm-mission-gate) | 개인, 시뮬레이션(SITL) | 문장 명령을 sLLM이 임무로 변환, 코드 검사와 사람 승인 후 왕복 비행 |
 | [RobotOps Dashboard](projects/ros2-robotops-dashboard.md) | 개인, 모의 데이터 | 장애 로그 진단과 MLflow·Grafana 운영 구성, 테스트 46개 |
 
 AIP Swarm에서 맡은 부분과 팀이 만든 부분의 경계는 [기여 정리](projects/aip-swarm-case-study.md)에 있습니다.
