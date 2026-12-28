@@ -23,4 +23,4 @@ Gazebo, Nav2, FastDDS, `gz_ros2_control`, 열화상 순찰 등 전체 시스템�
 ## 한계와 다음 개선
 
 - 전체 팀 코드는 [aip-swarm-portfolio](https://github.com/spongebobDG/aip-swarm-portfolio)에 공개했습니다.
-- 실차 3대 동시 구동은 무선 대역폭 문제로 실패했습니다.
+- 실차 3대 동시 구동은 무선 통신 지연으로 실패했습니다.
